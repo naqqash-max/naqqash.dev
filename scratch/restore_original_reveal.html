@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Restore Original Reveal</title>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <script>
+    async function process() {
+      const baseImg = new Image();
+      baseImg.src = '/images/Base_image_desktop.png';
+      await baseImg.decode();
+
+      const origMaskImg = new Image();
+      origMaskImg.src = '/orig.png';
+      await origMaskImg.decode();
+
+      const canvas = document.getElementById('c');
+      canvas.width = baseImg.naturalWidth; // 1672
+      canvas.height = baseImg.naturalHeight; // 941
+      const ctx = canvas.getContext('2d');
+
+      // Draw base image as 100% background ground truth
+      ctx.drawImage(baseImg, 0, 0);
+
+      // Offscreen canvas for original exo mask
+      const gCanvas = document.createElement('canvas');
+      gCanvas.width = canvas.width;
+      gCanvas.height = canvas.height;
+      const gCtx = gCanvas.getContext('2d');
+
+      // Align origMaskImg (1024x599) onto baseImg (1672x941)
+      // Head center in baseImg: X=808, Y=330 (eyes), chin=445
+      // Head center in origMaskImg: X=488, Y=224 (eyes), chin=325
+      const scale = 1.14;
+      const origW = origMaskImg.naturalWidth * scale;
+      const origH = origMaskImg.naturalHeight * scale;
+      const origX = 808 - (488 * scale);
+      const origY = 330 - (224 * scale);
+
+      gCtx.drawImage(origMaskImg, origX, origY, origW, origH);
+
+      // Create a feather mask targeting ONLY the exo mask armor around neck/chin (Y: 420 to 650)
+      const maskCanvas = document.createElement('canvas');
+      maskCanvas.width = canvas.width;
+      maskCanvas.height = canvas.height;
+      const mCtx = maskCanvas.getContext('2d');
+
+      const grad = mCtx.createRadialGradient(808, 510, 20, 808, 510, 150);
+      grad.addColorStop(0, 'rgba(0,0,0,1)');
+      grad.addColorStop(0.7, 'rgba(0,0,0,0.95)');
+      grad.addColorStop(1, 'rgba(0,0,0,0)');
+
+      mCtx.fillStyle = grad;
+      mCtx.beginPath();
+      mCtx.ellipse(808, 510, 150, 110, 0, 0, Math.PI * 2);
+      mCtx.fill();
+
+      // Clip mask
+      gCtx.globalCompositeOperation = 'destination-in';
+      gCtx.drawImage(maskCanvas, 0, 0);
+
+      // Composite onto base canvas
+      ctx.drawImage(gCanvas, 0, 0);
+
+      // Save
+      const dataUrl = canvas.toDataURL('image/png');
+      fetch('/save', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ dataUrl })
+      });
+    }
+    process();
+  </script>
+</body>
+</html>

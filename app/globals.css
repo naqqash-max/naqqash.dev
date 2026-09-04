@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+:root {
+  --color-void: #030304;
+  --color-ink: #0B0A10;
+  --color-violet-core: #7C3AED;
+  --color-hot-violet: #A855F7;
+  --color-cold-silver: #C9C5D0;
+  --color-text-main: #F6F2FF;
+  --p: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: var(--color-void);
+  color: var(--color-text-main);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  min-height: 100%;
+  width: 100%;
+}
+
+.font-sans {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: var(--font-mono), monospace;
+}
+
+/* Layer 1 Base portrait styling */
+.base-portrait {
+  background-image: url('/images/Base_image_desktop.png');
+}
+
+@media (max-width: 767px) and (orientation: portrait) {
+  .base-portrait {
+    background-image: url('/images/Base_image_mobile.png');
+  }
+}
+
+/* Entrance Animations for Hero Load Sequence */
+@keyframes basePortraitEntrance {
+  0% {
+    opacity: 0;
+    transform: scale(1.025);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInSimple {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-portrait-entrance {
+  animation: basePortraitEntrance 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-hero-step-1 {
+  opacity: 0;
+  animation: fadeInSimple 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards;
+}
+
+.animate-hero-step-2 {
+  opacity: 0;
+  animation: fadeInSimple 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.25s forwards;
+}
+
+.animate-hero-step-3 {
+  opacity: 0;
+  animation: fadeInSimple 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards;
+}
+
+.animate-hero-step-4 {
+  opacity: 0;
+  animation: fadeInSimple 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards;
+}
+
+.animate-hero-step-5 {
+  opacity: 0;
+  animation: fadeInSimple 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+}
+
+/* Nav Link Wipe-In Underline & Micro-Interactions */
+.nav-link-wipe {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding-bottom: 2px;
+  transition: color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+}
+
+.nav-link-wipe::after {
+  content: '';
+  position: absolute;
+  bottom: 6px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-violet-core);
+  transform: scaleX(0);
+  transform-origin: left;
+  opacity: 0;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
+}
+
+.nav-link-wipe:hover::after,
+.nav-link-wipe.active::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+.nav-link-wipe.active {
+  color: var(--color-text-main) !important;
+  text-shadow: 0 0 10px rgba(124, 58, 237, 0.5);
+}
+
+/* Continuous Marquee Keyframes & Utilities */
+@keyframes marqueeLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee-left-single {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marqueeLeft 42s linear infinite;
+}
+
+.single-marquee-group:hover .animate-marquee-left-single {
+  animation-play-state: paused;
+}
+
+/* Custom Cursor Rules for Fine Pointer Devices */
+@media (pointer: fine) {
+  body.custom-cursor-active,
+  body.custom-cursor-active a,
+  body.custom-cursor-active button,
+  body.custom-cursor-active [role="button"],
+  body.custom-cursor-active input,
+  body.custom-cursor-active textarea {
+    cursor: none !important;
+  }
+}
+
+/* Accessibility for Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .animate-portrait-entrance,
+  .animate-hero-step-1,
+  .animate-hero-step-2,
+  .animate-hero-step-3,
+  .animate-hero-step-4,
+  .animate-hero-step-5,
+  .scroll-reveal-item {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  
+  .nav-link-wipe::after {
+    transition: none !important;
+  }
+
+  .animate-marquee-left-single {
+    animation: none !important;
+    transform: none !important;
+  }
+}
