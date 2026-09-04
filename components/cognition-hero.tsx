@@ -320,11 +320,6 @@ export default function CognitionHero() {
     updateTargetPosition(e.clientX, e.clientY);
 
     if (e.pointerType !== "mouse") {
-      try {
-        e.currentTarget.setPointerCapture(e.pointerId);
-      } catch {
-        // fallback if setPointerCapture fails
-      }
       isTouchActiveRef.current = true;
     }
 
@@ -355,7 +350,7 @@ export default function CognitionHero() {
       {/* Hero container */}
       <section
         ref={heroRef}
-        className="hero-container relative isolate overflow-hidden w-full h-[100svh] min-h-[34rem] min-w-[320px] bg-[#030304] select-none touch-none"
+        className="hero-container relative isolate overflow-hidden w-full h-[100svh] min-h-[34rem] min-w-[320px] bg-[#030304] select-none touch-pan-y"
         onPointerEnter={handlePointerEnter}
         onPointerMove={handlePointerMove}
         onPointerLeave={handlePointerLeave}
