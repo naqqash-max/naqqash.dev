@@ -234,6 +234,43 @@ export default function CognitionHero() {
     };
   }, []);
 
+  // Global pointer move listener to ensure smooth mouse tracking across all hero overlay elements
+  useEffect(() => {
+    const handleGlobalPointerMove = (e: PointerEvent) => {
+      const hero = heroRef.current;
+      if (!hero) return;
+      const rect = hero.getBoundingClientRect();
+      const isInside =
+        e.clientX >= rect.left &&
+        e.clientX <= rect.right &&
+        e.clientY >= rect.top &&
+        e.clientY <= rect.bottom;
+
+      if (isInside) {
+        pointerTypeRef.current = e.pointerType;
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        targetPosRef.current = { x, y };
+
+        if (!hasPointerEnteredRef.current) {
+          hasPointerEnteredRef.current = true;
+          nodesRef.current.forEach((node) => {
+            node.x = x;
+            node.y = y;
+          });
+        }
+        engagementTargetRef.current = 1;
+      } else if (e.pointerType === "mouse") {
+        engagementTargetRef.current = 0;
+      }
+    };
+
+    window.addEventListener("pointermove", handleGlobalPointerMove, { passive: true });
+    return () => {
+      window.removeEventListener("pointermove", handleGlobalPointerMove);
+    };
+  }, []);
+
   const updateTargetPosition = (clientX: number, clientY: number) => {
     if (!heroRef.current) return;
     const rect = heroRef.current.getBoundingClientRect();
@@ -264,7 +301,17 @@ export default function CognitionHero() {
 
   const handlePointerLeave = (e: React.PointerEvent) => {
     if (e.pointerType === "mouse" || !isTouchActiveRef.current) {
-      engagementTargetRef.current = 0;
+      const hero = heroRef.current;
+      if (!hero) return;
+      const rect = hero.getBoundingClientRect();
+      const isInside =
+        e.clientX >= rect.left &&
+        e.clientX <= rect.right &&
+        e.clientY >= rect.top &&
+        e.clientY <= rect.bottom;
+      if (!isInside) {
+        engagementTargetRef.current = 0;
+      }
     }
   };
 
