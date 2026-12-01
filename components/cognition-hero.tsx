@@ -344,7 +344,7 @@ export default function CognitionHero() {
     <main className="w-full h-full">
       {/* Visually hidden H1 for accessibility */}
       <h1 className="sr-only">
-        Naqqash Abbasi — CS Graduate, Web Developer, Networking Enthusiast Personal Portfolio Hero
+        Naqqash Abbasi — IT Support, System Administration &amp; Networking Portfolio
       </h1>
 
       {/* Hero container */}
@@ -457,7 +457,7 @@ export default function CognitionHero() {
                 [SYS.MODE // COGNITION_FIELD_V2.0]
               </div>
               <div className="text-[12px] lg:text-[13px] font-medium uppercase tracking-[0.12em] text-[#F6F2FF] mt-0.5">
-                GRADUATE / WEB DEVELOPER / NETWORKING ENTHUSIAST
+                IT SUPPORT | SYSTEM ADMINISTRATION | NETWORKING
               </div>
             </div>
 

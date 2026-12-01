@@ -16,9 +16,28 @@ const fragmentMono = Fragment_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Naqqash Abbasi — Portfolio",
-  description: "Personal portfolio hero showcasing fluid cognition mask reveal.",
+  title: "Naqqash Abbasi | IT Support & System Administration",
+  description:
+    "Portfolio of Naqqash Abbasi — IT Support, System Administration and Networking professional with knowledge of Windows Server, Active Directory, networking and IT operations.",
   authors: [{ name: "Naqqash Abbasi" }],
+  keywords: [
+    "Naqqash Abbasi",
+    "IT Support",
+    "System Administration",
+    "Networking",
+    "Windows Server",
+    "Active Directory",
+    "Group Policy",
+    "CCNA",
+    "IT Operations",
+    "Linux Administration",
+  ],
+  openGraph: {
+    title: "Naqqash Abbasi | IT Support & System Administration",
+    description:
+      "Portfolio of Naqqash Abbasi — IT Support, System Administration and Networking professional with knowledge of Windows Server, Active Directory, networking and IT operations.",
+    type: "website",
+  },
 };
 
 export const viewport: Viewport = {

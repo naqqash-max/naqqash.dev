@@ -15,10 +15,10 @@ export default function WorkIndex() {
     const cats = new Set<string>();
     cats.add("ALL");
     projects.forEach((p) => {
-      if (p.category.includes("DESKTOP")) cats.add("DESKTOP");
-      if (p.category.includes("MOBILE")) cats.add("MOBILE");
-      if (p.category.includes("WEB")) cats.add("WEB");
+      if (p.category.includes("INFRASTRUCTURE")) cats.add("INFRASTRUCTURE");
       if (p.category.includes("NETWORKING")) cats.add("NETWORKING");
+      if (p.category.includes("LAB")) cats.add("LAB");
+      if (p.category.includes("DESKTOP")) cats.add("DESKTOP");
     });
     return Array.from(cats);
   }, []);
@@ -65,7 +65,7 @@ export default function WorkIndex() {
               </h2>
 
               <p className="font-mono text-xs sm:text-sm tracking-[0.14em] text-[#C9C5D0] uppercase">
-                SELECTED PROJECTS / APPLICATIONS / SYSTEMS
+                INFRASTRUCTURE LABS / NETWORKING / SELECTED SYSTEMS
               </p>
             </div>
 

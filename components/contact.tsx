@@ -38,7 +38,7 @@ export default function ContactSection() {
 
             <ScrollReveal delay={180} distance={16}>
               <p className="text-sm sm:text-base text-[#C9C5D0] leading-relaxed max-w-lg font-sans">
-                Open to opportunities, collaborations, and interesting projects in web development and networking.
+                Open to opportunities in IT Support, System Administration, Networking, and IT Operations.
               </p>
             </ScrollReveal>
 
@@ -67,10 +67,10 @@ export default function ContactSection() {
                   <span className="text-[#C9C5D0]/60">STATUS: ACTIVE</span>
                 </div>
 
-                <div className="p-6 sm:p-8 space-y-6">
+                <div className="p-6 sm:p-8 space-y-4">
                   {/* Single Clickable Email Contact CTA with Refined Hover */}
                   <a
-                    href="mailto:contact.naqqash@proton.me"
+                    href="mailto:naqqashabbaxi@gmail.com"
                     className="group flex items-center justify-between p-5 sm:p-6 rounded-xl border border-white/10 bg-[#030304]/80 hover:bg-[#7C3AED]/15 hover:border-[#7C3AED]/60 hover:shadow-[0_0_25px_rgba(124,58,237,0.25)] transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7C3AED]"
                   >
                     <div className="space-y-1.5">
@@ -78,7 +78,40 @@ export default function ContactSection() {
                         EMAIL
                       </div>
                       <div className="font-mono text-base sm:text-lg font-bold tracking-[0.08em] text-[#F6F2FF] group-hover:text-[#A855F7] transition-colors break-all">
-                        contact.naqqash@proton.me
+                        naqqashabbaxi@gmail.com
+                      </div>
+                    </div>
+
+                    <div className="w-10 h-10 rounded-full bg-white/[0.04] border border-white/10 flex items-center justify-center text-[#C9C5D0] group-hover:text-[#F6F2FF] group-hover:border-[#7C3AED] group-hover:bg-[#7C3AED] transition-all duration-300 shrink-0 ml-4">
+                      <svg
+                        className="w-4 h-4 transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M7 17L17 7M17 7H7M17 7V17"
+                        />
+                      </svg>
+                    </div>
+                  </a>
+
+                  {/* WhatsApp Contact Link */}
+                  <a
+                    href="https://wa.me/923045820965"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-center justify-between p-5 sm:p-6 rounded-xl border border-white/10 bg-[#030304]/80 hover:bg-[#7C3AED]/15 hover:border-[#7C3AED]/60 hover:shadow-[0_0_25px_rgba(124,58,237,0.25)] transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7C3AED]"
+                  >
+                    <div className="space-y-1.5">
+                      <div className="font-mono text-[0.64rem] uppercase tracking-[0.18em] text-[#7C3AED] font-semibold">
+                        WHATSAPP
+                      </div>
+                      <div className="font-mono text-sm sm:text-base font-bold tracking-[0.08em] text-[#F6F2FF] group-hover:text-[#A855F7] transition-colors break-all">
+                        +92 304 5820965
                       </div>
                     </div>
 
@@ -110,7 +143,7 @@ export default function ContactSection() {
             <div className="space-y-1">
               <div className="text-[#F6F2FF] font-bold tracking-[0.18em]">NAQQASH ABBASI</div>
               <div className="text-[#C9C5D0]/60 text-[0.58rem]">
-                COMPUTER SCIENCE GRADUATE · WEB DEVELOPER · NETWORKING ENTHUSIAST
+                IT SUPPORT | SYSTEM ADMINISTRATION | NETWORKING
               </div>
             </div>
 

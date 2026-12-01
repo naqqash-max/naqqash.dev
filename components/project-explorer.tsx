@@ -32,7 +32,7 @@ export default function ProjectExplorer({
       </div>
 
       {/* Category Filter Chips Bar */}
-      <div className="p-3 border-b border-white/10 flex items-center gap-1.5 overflow-x-auto no-scrollbar scroll-smooth">
+      <div className="p-3 border-b border-white/10 flex flex-wrap items-center gap-1.5">
         {categories.map((cat) => {
           const isActive = activeFilter === cat;
           return (

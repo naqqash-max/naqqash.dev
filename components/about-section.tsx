@@ -5,8 +5,8 @@ import ScrollReveal from "./scroll-reveal";
 
 export default function AboutSection() {
   const profileMetadata = [
-    { label: "ROLE", value: "COMPUTER SCIENCE GRADUATE" },
-    { label: "PRIMARY FOCUS", value: "WEB DEVELOPMENT / NETWORKING" },
+    { label: "ROLE", value: "IT SUPPORT / SYSADMIN" },
+    { label: "PRIMARY FOCUS", value: "INFRASTRUCTURE & NETWORKING" },
     { label: "STATUS", value: "OPEN TO OPPORTUNITIES" },
     { label: "LOCATION", value: "PAKISTAN" },
   ];
@@ -34,7 +34,7 @@ export default function AboutSection() {
             </h2>
 
             <p className="font-mono text-xs sm:text-sm tracking-[0.14em] text-[#C9C5D0] uppercase">
-              COMPUTER SCIENCE GRADUATE / WEB DEVELOPER / NETWORKING ENTHUSIAST
+              IT SUPPORT / SYSTEM ADMINISTRATION / NETWORKING
             </p>
           </header>
         </ScrollReveal>
@@ -45,9 +45,9 @@ export default function AboutSection() {
           <div className="lg:col-span-5 border-l-2 border-[#7C3AED] pl-6 py-2">
             <ScrollReveal delay={100}>
               <h3 className="font-mono text-2xl sm:text-4xl font-bold uppercase tracking-[0.06em] text-[#F6F2FF] leading-tight">
-                BUILDING FOR THE WEB.
+                RELIABLE SYSTEMS.
                 <br />
-                <span className="text-[#7C3AED]">LEARNING THE NETWORK.</span>
+                <span className="text-[#7C3AED]">RESILIENT NETWORKS.</span>
               </h3>
             </ScrollReveal>
             <ScrollReveal delay={200}>
@@ -61,17 +61,17 @@ export default function AboutSection() {
           <div className="lg:col-span-7 bg-[#0B0A10]/60 rounded-xl border border-white/10 p-6 sm:p-8 backdrop-blur-md space-y-4">
             <ScrollReveal delay={150}>
               <p className="text-base sm:text-lg leading-relaxed text-[#F6F2FF] font-sans">
-                I&apos;m a Computer Science graduate focused on building modern web experiences and practical software systems.
+                I&apos;m a BS Computer Science graduate from the University of the Punjab focused on IT infrastructure, system administration, and networking. I&apos;m interested in building, managing, and maintaining reliable IT environments through practical experience with Windows Server, Active Directory, networking, and IT operations.
               </p>
             </ScrollReveal>
             <ScrollReveal delay={250}>
               <p className="text-sm sm:text-base leading-relaxed text-[#C9C5D0] font-sans">
-                My primary focus is web development, while my growing interest in networking has led me toward CCNA concepts, network monitoring, and infrastructure telemetry.
+                I hold a CCNA certification from CORVIT Institute along with NAVTTC certifications in Digital Forensics and Cybersecurity. My practical experience covers Windows Server 2016 and 2019, Active Directory, DNS, DHCP, and Group Policy, as well as IT inventory management, Windows troubleshooting, and computer hardware.
               </p>
             </ScrollReveal>
             <ScrollReveal delay={350}>
               <p className="text-sm sm:text-base leading-relaxed text-[#C9C5D0] font-sans">
-                I enjoy turning ideas into working systems — taking a concept from initial design to intuitive user interface, down to the underlying backend logic.
+                I&apos;m familiar with Jira Service Management and ITSM concepts for structured incident and service request handling. Outside of Windows environments, I use Arch Linux and work with virtual machines in virt-manager for hands-on infrastructure learning.
               </p>
             </ScrollReveal>
           </div>

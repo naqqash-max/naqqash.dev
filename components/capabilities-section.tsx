@@ -4,92 +4,45 @@ import React from "react";
 import ScrollReveal from "./scroll-reveal";
 
 // ============================================================================
-// OFFICIAL & CRISP VECTOR SVG LOGO COMPONENTS
+// CRISP VECTOR SVG LOGO COMPONENTS FOR INFRASTRUCTURE, NETWORKING & IT OPS
 // ============================================================================
 
-const ReactLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="-11.5 -10.23174 23 20.46348" fill="currentColor" {...props}>
-    <circle cx="0" cy="0" r="2.05" fill="currentColor" />
-    <g stroke="currentColor" strokeWidth="1" fill="none">
-      <ellipse rx="11" ry="4.2" />
-      <ellipse rx="11" ry="4.2" transform="rotate(60)" />
-      <ellipse rx="11" ry="4.2" transform="rotate(120)" />
-    </g>
-  </svg>
-);
-
-const NextjsLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 180 180" fill="currentColor" {...props}>
-    <circle cx="90" cy="90" r="86" fill="currentColor" />
-    <path
-      d="M149.508 157.52L69.142 54H54v72h14.8V76.538l70.732 91.246a85.836 85.836 0 009.976-10.264z"
-      fill="#030304"
-    />
-    <rect x="115" y="54" width="15" height="72" fill="#030304" />
-  </svg>
-);
-
-const TypeScriptLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 128 128" fill="currentColor" {...props}>
-    <path d="M1.5 1.5h125v125H1.5z" fill="none" stroke="currentColor" strokeWidth="7" />
-    <path d="M42 50h36v12H60v52H44V62H42V50z" />
-    <path d="M80 102c4 4.5 9 7 15 7 6.5 0 10.5-3.5 10.5-8.5 0-5.5-4-7.5-12-10.5-11.5-4.5-16.5-9.5-16.5-19.5 0-11 9-18.5 22.5-18.5 9 0 16 3 20.5 9.5l-9.5 8c-3-4-7-5.5-11-5.5-5 0-8 3-8 6.5 0 4.5 3 6.5 11 9.5 12.5 5 17.5 10.5 17.5 20.5 0 11.5-9 19-24 19-10.5 0-18.5-4-23.5-11.5l11-8z" />
-  </svg>
-);
-
-const JavaScriptLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 128 128" fill="currentColor" {...props}>
-    <path d="M1.5 1.5h125v125H1.5z" fill="none" stroke="currentColor" strokeWidth="7" />
-    <path d="M46 102c3 4 8 6.5 13.5 6.5 7 0 11.5-3.5 11.5-11.5V50H87v47.5C87 112 76 118 60 118c-14.5 0-22.5-7.5-26.5-15.5l12.5-7.5z" />
-    <path d="M80 102c4 4.5 9 7 15 7 6.5 0 10.5-3.5 10.5-8.5 0-5.5-4-7.5-12-10.5-11.5-4.5-16.5-9.5-16.5-19.5 0-11 9-18.5 22.5-18.5 9 0 16 3 20.5 9.5l-9.5 8c-3-4-7-5.5-11-5.5-5 0-8 3-8 6.5 0 4.5 3 6.5 11 9.5 12.5 5 17.5 10.5 17.5 20.5 0 11.5-9 19-24 19-10.5 0-18.5-4-23.5-11.5l11-8z" />
-  </svg>
-);
-
-const TailwindLogo = (props: React.SVGProps<SVGSVGElement>) => (
+const WindowsServerLogo = (props: React.SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C7.666 17.818 9.027 19.2 12.001 19.2c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z" />
+    <path d="M3 5.5L10.5 4.4V11.3H3V5.5ZM11.5 4.2L21 2.8V11.3H11.5V4.2ZM3 12.3H10.5V19.3L3 18.2V12.3ZM11.5 12.3H21V20.8L11.5 19.4V12.3Z" />
   </svg>
 );
 
-const NodeLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M12 1.608l10.392 6v12L12 25.608l-10.392-6v-12L12 1.608zm0 2.308L3.208 8.916v9.168L12 23.084l8.792-5V8.916L12 3.916z" />
-    <path d="M12 6.5l6.062 3.5v7L12 20.5l-6.062-3.5v-7L12 6.5z" fill="none" stroke="currentColor" strokeWidth="1.5" />
-    <circle cx="12" cy="13.5" r="2.5" />
+const ActiveDirectoryLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" {...props}>
+    <rect x="9" y="3" width="6" height="4" rx="1" />
+    <rect x="3" y="16" width="6" height="4" rx="1" />
+    <rect x="15" y="16" width="6" height="4" rx="1" />
+    <path d="M12 7v4M6 16v-3a2 2 0 012-2h8a2 2 0 012 2v3" strokeLinecap="round" />
   </svg>
 );
 
-const FastApiLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="1.8" />
-    <path d="M13 3L6 13h5l-1 8 7-10h-5l1-8z" />
+const GroupPolicyLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" {...props}>
+    <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z" strokeLinejoin="round" />
+    <path d="M9.5 12l1.8 1.8L15 10" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
-const FirebaseLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M3.89 15.672L6.5 2.506a.715.715 0 011.312-.136l2.84 5.378-10.762 7.924zm15.82 1.488l-2.73-14.16a.71.71 0 00-1.282-.266L3.434 17.51l7.85 4.398a1.442 1.442 0 001.386 0l7.04-3.748zM11.954 9.17l-2.07-3.957-6.9 11.967 8.97-8.01z" />
+const DnsLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" {...props}>
+    <circle cx="12" cy="12" r="9" />
+    <ellipse cx="12" cy="12" rx="4" ry="9" />
+    <path d="M3.5 9h17M3.5 15h17" />
   </svg>
 );
 
-const PostgresLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M12 3.5C7.3 3.5 3.5 7.3 3.5 12S7.3 20.5 12 20.5 20.5 16.7 20.5 12 16.7 3.5 12 3.5zm-1 4.5h2v5.5h-2V8zm0 7h2v2h-2v-2z" />
-  </svg>
-);
-
-const FirestoreLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 15l-4-4h3V8h2v6h3l-4 4z" />
-  </svg>
-);
-
-const RestApiLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M4 6h16v3H4V6zm0 5h16v3H4v-3zm0 5h16v3H4v-3z" fill="none" stroke="currentColor" strokeWidth="1.5" />
-    <circle cx="7" cy="7.5" r="1" />
-    <circle cx="7" cy="12.5" r="1" />
-    <circle cx="7" cy="17.5" r="1" />
+const DhcpLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" {...props}>
+    <rect x="4" y="4" width="16" height="5" rx="1.2" />
+    <rect x="4" y="15" width="7" height="5" rx="1.2" />
+    <rect x="13" y="15" width="7" height="5" rx="1.2" />
+    <path d="M12 9v3M7.5 15v-3h9v3" strokeLinecap="round" />
   </svg>
 );
 
@@ -100,25 +53,52 @@ const CiscoCcnaLogo = (props: React.SVGProps<SVGSVGElement>) => (
 );
 
 const TcpIpLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <circle cx="6" cy="6" r="3" stroke="currentColor" strokeWidth="1.5" fill="none" />
-    <circle cx="18" cy="6" r="3" stroke="currentColor" strokeWidth="1.5" fill="none" />
-    <circle cx="12" cy="18" r="3" stroke="currentColor" strokeWidth="1.5" fill="none" />
-    <path d="M8.5 7.5l7 0M7.5 8.5l3.5 7M16.5 8.5l-3.5 7" stroke="currentColor" strokeWidth="1.5" />
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" {...props}>
+    <circle cx="6" cy="6" r="3" />
+    <circle cx="18" cy="6" r="3" />
+    <circle cx="12" cy="18" r="3" />
+    <path d="M8.5 7.5h7M7.5 8.5l3.5 7M16.5 8.5l-3.5 7" />
   </svg>
 );
 
-const IcmpLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M2 12h4l3-7 4 14 3-9 2 4h4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+const RoutingSwitchingLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" {...props}>
+    <rect x="3" y="6" width="18" height="12" rx="2" />
+    <path d="M7 10h4m2 0h4M7 14h4m2 0h4" strokeLinecap="round" />
   </svg>
 );
 
-const NetworkMonitoringLogo = (props: React.SVGProps<SVGSVGElement>) => (
+const LinuxLogo = (props: React.SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <rect x="2" y="3" width="20" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="1.8" />
-    <path d="M8 21h8M12 17v4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-    <path d="M6 10l3-3 3 3 6-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M12 2c-3.3 0-6 2.7-6 6 0 2.2 1.2 4.1 3 5.2V16c0 1.1.9 2 2 2h2c1.1 0 2-.9 2-2v-2.8c1.8-1.1 3-3 3-5.2 0-3.3-2.7-6-6-6zm-2 18c-1.1 0-2 .9-2 2h8c0-1.1-.9-2-2-2h-4z" />
+  </svg>
+);
+
+const VirtualizationLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" {...props}>
+    <rect x="3" y="4" width="11" height="9" rx="1.5" />
+    <rect x="10" y="11" width="11" height="9" rx="1.5" />
+  </svg>
+);
+
+const PowerShellLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" {...props}>
+    <rect x="3" y="4" width="18" height="16" rx="2" />
+    <path d="M7 9l4 3-4 3M13 15h4" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
+const ItsmLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" {...props}>
+    <rect x="4" y="4" width="16" height="16" rx="2" />
+    <path d="M8 9h8M8 13h5M8 17h3" strokeLinecap="round" />
+  </svg>
+);
+
+const HardwareSupportLogo = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" {...props}>
+    <rect x="7" y="7" width="10" height="10" rx="1.5" />
+    <path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4" strokeLinecap="round" />
   </svg>
 );
 
@@ -135,20 +115,8 @@ const GithubLogo = (props: React.SVGProps<SVGSVGElement>) => (
   </svg>
 );
 
-const LinuxLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M12 2c-3.3 0-6 2.7-6 6 0 2.2 1.2 4.1 3 5.2V16c0 1.1.9 2 2 2h2c1.1 0 2-.9 2-2v-2.8c1.8-1.1 3-3 3-5.2 0-3.3-2.7-6-6-6zm-2 18c-1.1 0-2 .9-2 2h8c0-1.1-.9-2-2-2h-4z" />
-  </svg>
-);
-
-const VsCodeLogo = (props: React.SVGProps<SVGSVGElement>) => (
-  <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
-    <path d="M23.15 2.587L18.21.21a1.494 1.494 0 00-1.705.291L7.52 9.296 3.197 6.016a.748.748 0 00-1.01.127L.18 8.7a.75.75 0 00.126 1.054L4.85 13.25.306 16.745a.748.748 0 00-.126 1.054l2.007 2.558a.748.748 0 001.01.127l4.323-3.28 8.985 8.795a1.494 1.494 0 001.705.291l4.94-2.377A1.5 1.5 0 0024 22.865V3.977a1.5 1.5 0 00-.85-1.39zM18 17.55l-6.85-5.55L18 6.45v11.1z" />
-  </svg>
-);
-
 // ============================================================================
-// UNIFIED TECH STACK SEQUENCE (ALL TECHNOLOGIES IN ONE LINE)
+// UNIFIED SYSTEMS & NETWORKING STACK + ORGANIZED CAPABILITIES MATRIX
 // ============================================================================
 
 export interface TechItem {
@@ -157,26 +125,89 @@ export interface TechItem {
   svg: (props: React.SVGProps<SVGSVGElement>) => React.JSX.Element;
 }
 
+export interface CapabilityCategory {
+  code: string;
+  title: string;
+  skills: string[];
+}
+
 const unifiedTechStack: TechItem[] = [
-  { id: "react", name: "REACT", svg: ReactLogo },
-  { id: "nextjs", name: "NEXT.JS", svg: NextjsLogo },
-  { id: "typescript", name: "TYPESCRIPT", svg: TypeScriptLogo },
-  { id: "javascript", name: "JAVASCRIPT", svg: JavaScriptLogo },
-  { id: "tailwind", name: "TAILWIND CSS", svg: TailwindLogo },
-  { id: "nodejs", name: "NODE.JS", svg: NodeLogo },
-  { id: "fastapi", name: "FASTAPI", svg: FastApiLogo },
-  { id: "firebase", name: "FIREBASE", svg: FirebaseLogo },
-  { id: "postgresql", name: "POSTGRESQL", svg: PostgresLogo },
-  { id: "firestore", name: "FIRESTORE", svg: FirestoreLogo },
-  { id: "restapi", name: "REST APIS", svg: RestApiLogo },
-  { id: "ccna", name: "CCNA CONCEPTS", svg: CiscoCcnaLogo },
+  { id: "winserver", name: "WINDOWS SERVER", svg: WindowsServerLogo },
+  { id: "ad", name: "ACTIVE DIRECTORY", svg: ActiveDirectoryLogo },
+  { id: "gpo", name: "GROUP POLICY", svg: GroupPolicyLogo },
+  { id: "dns", name: "DNS", svg: DnsLogo },
+  { id: "dhcp", name: "DHCP", svg: DhcpLogo },
+  { id: "ccna", name: "CCNA", svg: CiscoCcnaLogo },
   { id: "tcpip", name: "TCP / IP", svg: TcpIpLogo },
-  { id: "icmp", name: "ICMP TELEMETRY", svg: IcmpLogo },
-  { id: "netmon", name: "NETWORK MONITORING", svg: NetworkMonitoringLogo },
+  { id: "routing", name: "ROUTING & SWITCHING", svg: RoutingSwitchingLogo },
+  { id: "archlinux", name: "ARCH LINUX", svg: LinuxLogo },
+  { id: "virtmanager", name: "VIRT-MANAGER", svg: VirtualizationLogo },
+  { id: "powershell", name: "POWERSHELL", svg: PowerShellLogo },
+  { id: "jira", name: "JIRA SERVICE MGMT", svg: ItsmLogo },
+  { id: "hardware", name: "HARDWARE SUPPORT", svg: HardwareSupportLogo },
   { id: "git", name: "GIT", svg: GitLogo },
   { id: "github", name: "GITHUB", svg: GithubLogo },
-  { id: "linux", name: "LINUX", svg: LinuxLogo },
-  { id: "vscode", name: "VS CODE", svg: VsCodeLogo },
+];
+
+const capabilityCategories: CapabilityCategory[] = [
+  {
+    code: "SYS.01",
+    title: "System Administration",
+    skills: [
+      "Windows Server 2016 / 2019",
+      "Active Directory",
+      "Group Policy Management",
+      "DNS",
+      "DHCP",
+      "User and Computer Management",
+      "Windows Administration",
+    ],
+  },
+  {
+    code: "NET.02",
+    title: "Networking",
+    skills: [
+      "CCNA Networking Fundamentals",
+      "TCP/IP",
+      "IPv4 Addressing and Subnetting",
+      "LAN and WAN",
+      "VLAN Fundamentals",
+      "Routing and Switching",
+      "DNS Troubleshooting",
+    ],
+  },
+  {
+    code: "SUP.03",
+    title: "IT Support",
+    skills: [
+      "Hardware Troubleshooting",
+      "Windows OS Troubleshooting",
+      "Software Installation and Configuration",
+      "IT Inventory Management",
+      "User Account Management",
+      "Technical Support",
+    ],
+  },
+  {
+    code: "LNX.04",
+    title: "Linux and Virtualization",
+    skills: [
+      "Arch Linux",
+      "Linux Fundamentals",
+      "Virtual Machines",
+      "virt-manager",
+    ],
+  },
+  {
+    code: "ITSM.05",
+    title: "IT Service Management",
+    skills: [
+      "Jira Service Management",
+      "Incident Management Fundamentals",
+      "Service Requests",
+      "Ticket Management",
+    ],
+  },
 ];
 
 export default function CapabilitiesSection() {
@@ -207,13 +238,13 @@ export default function CapabilitiesSection() {
               </h2>
 
               <p className="font-mono text-xs sm:text-sm tracking-[0.14em] text-[#C9C5D0] uppercase">
-                TECH STACK / SYSTEMS / TOOLS
+                INFRASTRUCTURE / NETWORKING / IT OPERATIONS
               </p>
             </div>
 
             <div className="font-mono text-xs uppercase tracking-[0.16em] text-[#C9C5D0] bg-white/[0.03] border border-white/10 px-4 py-2 rounded-lg flex items-center gap-2 self-start md:self-end">
-              <span className="text-[#7C3AED] font-bold">UNIFIED STACK //</span>
-              <span className="text-white font-bold">{String(unifiedTechStack.length).padStart(2, "0")} TECHNOLOGIES</span>
+              <span className="text-[#7C3AED] font-bold">CORE DOMAINS //</span>
+              <span className="text-white font-bold">05 CATEGORIES</span>
             </div>
           </header>
         </ScrollReveal>
@@ -222,7 +253,7 @@ export default function CapabilitiesSection() {
         <ScrollReveal delay={120}>
           <div className="border-l-2 border-[#7C3AED] pl-4 sm:pl-6 py-1">
             <h3 className="font-mono text-lg sm:text-2xl font-bold uppercase tracking-[0.06em] text-[#F6F2FF]">
-              TECHNOLOGIES I USE TO BUILD, CONNECT AND EXPLORE.
+              SYSTEMS, NETWORKS, AND TOOLS I USE TO SUPPORT AND MAINTAIN IT INFRASTRUCTURE.
             </h3>
           </div>
         </ScrollReveal>
@@ -260,18 +291,58 @@ export default function CapabilitiesSection() {
         </div>
       </ScrollReveal>
 
-      {/* 4. COMPACT SECTION FOOTER */}
+      {/* 4. ORGANIZED CAPABILITIES MATRIX */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 md:px-12 relative z-10 pt-10 sm:pt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          {capabilityCategories.map((category, idx) => (
+            <ScrollReveal key={category.code} delay={120 + idx * 70} distance={18}>
+              <div className="h-full bg-[#0B0A10]/60 rounded-xl border border-white/10 p-5 sm:p-6 backdrop-blur-md hover:border-[#7C3AED]/40 transition-colors duration-300 flex flex-col justify-between gap-4">
+                <div>
+                  <div className="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-white/10">
+                    <span className="font-mono text-[0.6rem] uppercase tracking-[0.18em] text-[#7C3AED] font-bold">
+                      [ {category.code} ]
+                    </span>
+                    <span className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-[#C9C5D0]/60">
+                      {String(category.skills.length).padStart(2, "0")} ITEMS
+                    </span>
+                  </div>
+
+                  <h4 className="font-mono text-sm sm:text-base font-bold uppercase tracking-[0.1em] text-[#F6F2FF] mb-4">
+                    {category.title}
+                  </h4>
+
+                  <ul className="space-y-2">
+                    {category.skills.map((skill) => (
+                      <li
+                        key={skill}
+                        className="flex items-start gap-2.5 text-xs sm:text-sm text-[#C9C5D0] font-sans"
+                      >
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] mt-1.5 shrink-0" />
+                        <span>{skill}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </ScrollReveal>
+          ))}
+        </div>
+      </div>
+
+      {/* 5. COMPACT SECTION FOOTER */}
       <div className="max-w-7xl mx-auto px-4 sm:px-8 md:px-12 relative z-10 pt-8 sm:pt-10">
         <ScrollReveal delay={280}>
           <footer className="border-t border-white/10 pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 font-mono text-[0.62rem] uppercase tracking-[0.16em]">
             <div className="flex items-center gap-2 text-[#C9C5D0]">
               <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED]" />
               <span className="text-[#C9C5D0]/70">CURRENT DIRECTION:</span>
-              <span className="text-[#F6F2FF] font-semibold">WEB DEVELOPMENT + NETWORKING</span>
+              <span className="text-[#F6F2FF] font-semibold">
+                IT SUPPORT | SYSTEM ADMINISTRATION | NETWORKING
+              </span>
             </div>
 
             <div className="flex items-center gap-2">
-              {["BUILDING", "LEARNING", "EXPLORING"].map((tag) => (
+              {["SUPPORTING", "ADMINISTERING", "NETWORKING"].map((tag) => (
                 <span
                   key={tag}
                   className="text-[0.58rem] text-[#C9C5D0]/80 bg-white/[0.03] border border-white/10 px-2.5 py-0.5 rounded"

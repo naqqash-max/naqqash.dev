@@ -36,14 +36,10 @@ export default function ProjectDetail({ project, totalProjects }: ProjectDetailP
 
   const getStatusBadgeStyle = (status: Project["status"]) => {
     switch (status) {
-      case "LIVE":
-        return "bg-emerald-950/60 text-emerald-400 border-emerald-500/30 shadow-[0_0_12px_rgba(16,185,129,0.2)]";
+      case "LAB PROJECT":
+        return "bg-cyan-950/60 text-cyan-300 border-cyan-500/30 shadow-[0_0_12px_rgba(6,182,212,0.2)]";
       case "DESKTOP APP":
         return "bg-[#7C3AED]/15 text-[#A855F7] border-[#7C3AED]/40 shadow-[0_0_12px_rgba(124,58,237,0.2)]";
-      case "MOBILE APP":
-        return "bg-indigo-950/60 text-indigo-300 border-indigo-500/30 shadow-[0_0_12px_rgba(99,102,241,0.2)]";
-      case "MOBILE + WEB":
-        return "bg-purple-950/60 text-purple-300 border-purple-500/30 shadow-[0_0_12px_rgba(168,85,247,0.2)]";
       default:
         return "bg-white/5 text-[#C9C5D0] border-white/10";
     }
@@ -97,7 +93,7 @@ export default function ProjectDetail({ project, totalProjects }: ProjectDetailP
 
         {/* Project Preview Image Container */}
         <div className="relative w-full h-[220px] sm:h-[300px] md:h-[340px] rounded-lg border border-white/10 bg-[#030304] overflow-hidden group transition-all duration-500 hover:border-[#7C3AED]/40 hover:shadow-[0_0_30px_rgba(124,58,237,0.15)]">
-          {!imageError ? (
+          {displayedProject.image && !imageError ? (
             <Image
               key={`${displayedProject.id}-${displayedProject.image}`}
               src={displayedProject.image}
@@ -109,16 +105,16 @@ export default function ProjectDetail({ project, totalProjects }: ProjectDetailP
               onError={() => setImageError(true)}
             />
           ) : (
-            /* Fallback preview image */
+            /* Fallback preview card for lab environments / missing images */
             <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-gradient-to-br from-[#0B0A10] via-[#030304] to-[#160F2C]">
               <div className="w-12 h-12 rounded-full border border-[#7C3AED]/40 flex items-center justify-center text-[#7C3AED] font-mono text-sm mb-3">
                 {displayedProject.id}
               </div>
-              <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#F6F2FF] font-semibold">
+              <span className="font-mono text-xs uppercase tracking-[0.2em] text-[#F6F2FF] font-semibold text-center">
                 {displayedProject.title}
               </span>
-              <span className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-[#C9C5D0] mt-1">
-                {displayedProject.status} SYSTEM ARCHIVE
+              <span className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-[#C9C5D0] mt-1 text-center">
+                {displayedProject.status} · {displayedProject.category}
               </span>
             </div>
           )}

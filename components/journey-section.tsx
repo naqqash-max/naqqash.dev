@@ -14,35 +14,36 @@ export interface JourneyMilestone {
 const milestones: JourneyMilestone[] = [
   {
     year: "2022",
-    title: "COMPUTER SCIENCE",
+    title: "BS COMPUTER SCIENCE",
     description:
-      "Started my Computer Science journey and built the foundation for software development and problem solving.",
+      "Started my BS Computer Science degree at the University of the Punjab, building a foundation in operating systems, networking, and computing fundamentals.",
   },
   {
     year: "2024",
-    title: "BUILDING",
+    title: "SYSTEMS & PROJECTS",
     description:
-      "Started turning ideas into practical software projects across web, desktop, and mobile applications.",
+      "Built technical tools including NetVision while gaining hands-on experience with Linux, virtual machines, and network diagnostics.",
   },
   {
     year: "2026",
-    title: "GRADUATE",
+    title: "CS GRADUATE",
     description:
-      "Completed my Computer Science degree and moved toward a more focused path in web development and networking.",
+      "Completed my BS Computer Science degree from the University of the Punjab and focused my career on IT infrastructure and operations.",
   },
   {
-    year: "NOW",
-    title: "WEB + NETWORKING",
+    year: "IT SUPPORT",
+    title: "IT SUPPORT INTERNSHIP",
     description:
-      "Building modern web experiences while expanding my knowledge of networking, infrastructure, and network monitoring.",
+      "Practical IT Support internship experience in Windows OS troubleshooting, basic hardware and software support, IT inventory management, Windows Server exposure, and connectivity troubleshooting.",
+    statusLabel: "INTERNSHIP",
   },
   {
-    year: "CURRENTLY",
-    title: "PURSUING CCNA",
+    year: "CERTIFIED",
+    title: "CCNA & NAVTTC",
     description:
-      "Currently studying toward Cisco CCNA, focusing on networking fundamentals, routing, switching, and infrastructure.",
+      "Earned Cisco CCNA certification from CORVIT Institute along with NAVTTC certifications in Digital Forensics and Cybersecurity.",
     isCurrent: true,
-    statusLabel: "IN PROGRESS",
+    statusLabel: "COMPLETED",
   },
 ];
 
@@ -89,7 +90,7 @@ export default function JourneySection() {
           <header className="pb-6 border-b border-white/10">
             <div className="inline-flex items-center gap-2 font-mono text-[0.64rem] uppercase tracking-[0.18em] text-[#7C3AED] bg-[#7C3AED]/10 border border-[#7C3AED]/30 px-3 py-1 rounded-full mb-3">
               <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED] animate-ping" />
-              <span>[ DEVELOPMENT JOURNEY // 004 ]</span>
+              <span>[ CAREER &amp; EDUCATION // 004 ]</span>
             </div>
 
             <h2 className="font-mono text-3xl sm:text-5xl font-bold uppercase tracking-[0.08em] text-[#F6F2FF] mb-2">
@@ -97,7 +98,7 @@ export default function JourneySection() {
             </h2>
 
             <p className="font-mono text-xs sm:text-sm tracking-[0.14em] text-[#C9C5D0] uppercase">
-              FROM COMPUTER SCIENCE TO WEB DEVELOPMENT + NETWORKING
+              EDUCATION, IT EXPERIENCE &amp; CERTIFICATIONS
             </p>
           </header>
         </ScrollReveal>
@@ -239,13 +240,15 @@ export default function JourneySection() {
             <div className="flex items-center gap-2 text-[#C9C5D0]">
               <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED]" />
               <span className="text-[#C9C5D0]/70">ACTIVE DIRECTION:</span>
-              <span className="text-[#F6F2FF] font-semibold">WEB DEVELOPMENT + CCNA</span>
+              <span className="text-[#F6F2FF] font-semibold">
+                IT SUPPORT | SYSTEM ADMINISTRATION | NETWORKING
+              </span>
             </div>
 
             <div className="flex items-center gap-2">
               <span className="text-[#C9C5D0]/70">STATUS //</span>
               <span className="text-[#7C3AED] bg-[#7C3AED]/10 border border-[#7C3AED]/30 px-2.5 py-0.5 rounded">
-                CONTINUOUS LEARNING
+                CCNA CERTIFIED
               </span>
             </div>
           </footer>
